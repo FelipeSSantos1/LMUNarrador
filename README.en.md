@@ -6,10 +6,6 @@ Live two-voice race commentary for **Le Mans Ultimate (LMU)**: a **narrator** wh
 action and a **commentator** who analyses the race. Built for streams and recordings: the audio
 comes out on a separate channel, and you pick it up in OBS with VB-Cable.
 
-> **Language note:** the narration is in **Brazilian Portuguese** and the app interface is in
-> Portuguese. This page is a full English guide. Whenever it mentions a tab or button, the
-> Portuguese name shown in the app is given in *italics*. See the [interface glossary](#interface-glossary).
-
 This is where you download the app and find the steps to activate your subscription and set up
 the AI service keys.
 
