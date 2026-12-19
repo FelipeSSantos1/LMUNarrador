@@ -10,7 +10,7 @@ This is where you download the app and find the steps to activate your subscript
 the AI service keys.
 
 - Download the latest version from **[Releases](https://github.com/FelipeSSantos1/LMUNarrador/releases/latest)**.
-- Subscription (monthly or yearly): **[buy a license](https://lmunarrador.lemonsqueezy.com/checkout/buy/c4b8a09f-1c1d-4f7e-a5c7-00b046d23bbc)**.
+- Subscription (monthly or yearly): **[buy a license](https://buy.polar.sh/polar_cl_RPAfyXGy7klokABlwqVbPehzj3otf9ttPTyvW3wxNZr)**.
 
 ---
 
@@ -80,8 +80,9 @@ the AI service keys.
 
 ## Subscription
 
-Sales are handled by [Lemon Squeezy](https://www.lemonsqueezy.com/), which takes care of payment
-and taxes. After you buy, the license key arrives by email.
+Sales are handled by [Polar](https://polar.sh/), which takes care of payment and taxes. After
+you buy, the license key arrives by email and is also in **My purchases** (*Minhas compras*),
+Polar's customer portal (<https://polar.sh/lmu-narrador/portal>), where you sign in with the email you bought with.
 
 | Plan | Price | Includes |
 |-------|-------|--------|
@@ -94,7 +95,8 @@ TTS) require an active subscription.
 
 - **One active computer per key.** To use another PC, open the app on the first one, go to the
   **License** tab (*Licença*) and click **Deactivate this computer** (*Desativar este
-  computador*); then activate the key on the other one.
+  computador*); then activate the key on the other one. If the first PC no longer exists,
+  free the slot in **My purchases** (*Minhas compras*).
 - The license is checked online every 6 hours and stays valid for up to 7 days without internet.
 - If the subscription ends, the app goes back to templates only. Renew to get AI-written lines
   back.
@@ -119,7 +121,7 @@ The app is in Portuguese. Here is what you will see:
 | **Ativar** | Activate |
 | **Desativar este computador** | Deactivate this computer |
 | **Renovar/Assinar** | Renew / Subscribe |
-| **Minhas compras** | My orders |
+| **Minhas compras** | My purchases |
 | **Salvar chaves** | Save keys |
 | **Carregar vozes** | Load voices |
 | **Ouvir** | Listen (test the voice) |
@@ -154,8 +156,8 @@ The app is **portable**: one folder, no installer. To uninstall, delete the fold
 
 ### Step by step
 
-1. **Buy the subscription** here: **[buy a license](https://lmunarrador.lemonsqueezy.com/checkout/buy/c4b8a09f-1c1d-4f7e-a5c7-00b046d23bbc?enabled=2317876%2C2317894)**. Choose the monthly or the yearly plan. Billing is handled by Lemon Squeezy.
-2. **Find the license key in the email** you used for the purchase. It is also on your Lemon Squeezy orders page ("My Orders").
+1. **Buy the subscription** here: **[buy a license](https://buy.polar.sh/polar_cl_RPAfyXGy7klokABlwqVbPehzj3otf9ttPTyvW3wxNZr)**. Choose the monthly or the yearly plan. Billing is handled by Polar.
+2. **Find the license key in the email** you used for the purchase. It is also in **My purchases** (<https://polar.sh/lmu-narrador/portal>): sign in with the same email and Polar sends you a code.
 3. In the app, open the **License** tab (*Licença*).
 4. **Paste the key** into the field (it is masked) and click **Activate** (*Ativar*).
 5. The tab now shows **"License active on this computer"** (*Licença ativa neste computador*). The AI and the emotion voice you configured start working again from the next line, with no restart.
@@ -164,9 +166,9 @@ The app is **portable**: one folder, no installer. To uninstall, delete the fold
 
 ### License rules
 
-- **One active computer per key.** To use another PC, open the app on the first one and click **Deactivate this computer** (needs internet). Then activate the same key on the other PC. If the first PC no longer exists (reformatted, broken), message me on Discord to free the slot.
+- **One active computer per key.** To use another PC, open the app on the first one and click **Deactivate this computer** (needs internet). Then activate the same key on the other PC. If the first PC no longer exists (reformatted, broken), free the slot yourself in **My purchases** (*Minhas compras*) and activate the key on the new PC.
 - **Pasting the already-active key again** only tells you it is already active on this computer. Pasting a **different** key replaces the license, and the previous one is deactivated on this computer.
-- **When the subscription ends** (cancelled or expired), the tab shows **"vencida"** (expired) and the app goes back to templates only from the next line. A warning line also appears in the main window. To come back, renew in **My Orders** (*Minhas compras*) or subscribe again with the **Renew/Subscribe** button (*Renovar/Assinar*) on the tab. A new subscription may issue a new key: activate it on the tab.
+- **When the subscription ends** (cancelled or expired), the tab shows **"vencida"** (expired) and the app goes back to templates only from the next line. A warning line also appears in the main window. To come back, renew in **My purchases** (*Minhas compras*) or subscribe again with the **Renew/Subscribe** button (*Renovar/Assinar*) on the tab. The key from a new purchase arrives by email and is also in **My purchases**: activate it on the tab.
 - **Offline:** the app checks the license every 6 hours and **tolerates up to 7 days** without being able to check. After that it shows "Licença não confirmada" (License not confirmed) until the internet is back, and then recovers on its own within a few minutes.
 - **Windows clock:** setting the computer clock back invalidates the license until the next online check. Keep automatic time on.
 - The `licenca.dat` file, in the app folder, stores the license state. It is tied to your computer. **Do not edit it, copy it to another PC or share it**: it contains your key.
@@ -293,7 +295,7 @@ Read the notes for each version on [Releases](https://github.com/FelipeSSantos1/
 
 - **"LMU: aguardando o jogo" (waiting for the game).** Check *Enable Plugins* in the game (section 1), fully close and reopen LMU, and use the same permission level for both.
 - **The License tab says "Licença não confirmada" (not confirmed).** No internet for more than 7 days, or the Windows clock is wrong. Connect and check that automatic time is on. The app retries on its own.
-- **"Esta licença já está ativa em outro computador" (already active on another computer).** Use **Deactivate this computer** on the other PC, or message me on Discord if it no longer exists.
+- **"Esta licença já está ativa em outro computador" (already active on another computer).** Use **Deactivate this computer** on the other PC, or, if it no longer exists, free the slot in **My purchases** (*Minhas compras*).
 - **"Licença necessária" (License required).** The subscription is not active. Activate the key (section 2) or renew.
 - **The AI does not speak, only ready-made lines.** The Gemini/DeepSeek key is missing, was rejected, or the account has no balance/quota. Check the **Keys** tab (*Chaves*) and the LLM indicator in the main window.
 - **The emotion voice falls back to the normal voice.** ElevenLabs key missing or rejected, voice not found, credits running low or daily limit reached. Test with **Listen** (*Ouvir*).
@@ -306,7 +308,7 @@ For other problems, open an *issue* in this repository or message me on Discord:
 ## 9. Privacy
 
 - Your API keys stay **only on your computer**, in `chaves.toml`. The app does not send them to me or write them to logs.
-- To validate the license, the app contacts **Lemon Squeezy** (`api.lemonsqueezy.com`) and sends the **license key** and your **computer name**. Nothing else is sent for validation, and the app does not store your purchase details.
+- To validate the license, the app contacts **Polar** (`api.polar.sh`) and sends the **license key** and your **computer name**. Nothing else is sent for validation, and the app does not store your purchase details.
 - To write the lines, the app sends the **text of the race events** (positions, times, incidents) to the AI service you chose, using **your** key and subject to its terms.
 - The app does not send your game telemetry anywhere else.
 

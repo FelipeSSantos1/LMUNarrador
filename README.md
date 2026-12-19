@@ -10,7 +10,7 @@ Aqui estão os downloads do app e o passo a passo para ativar a sua assinatura e
 chaves dos serviços de IA.
 
 - Baixe a versão mais recente em **[Releases](https://github.com/FelipeSSantos1/LMUNarrador/releases/latest)**.
-- Assinatura (mensal ou anual): **[comprar a licença](https://lmunarrador.lemonsqueezy.com/checkout/buy/c4b8a09f-1c1d-4f7e-a5c7-00b046d23bbc)**.
+- Assinatura (mensal ou anual): **[comprar a licença](https://buy.polar.sh/polar_cl_RPAfyXGy7klokABlwqVbPehzj3otf9ttPTyvW3wxNZr)**.
 
 ---
 
@@ -78,8 +78,9 @@ chaves dos serviços de IA.
 
 ## Assinatura
 
-A venda é feita pelo [Lemon Squeezy](https://www.lemonsqueezy.com/), que cuida do pagamento e dos
-impostos. Depois da compra, a chave de licença chega por e-mail.
+A venda é feita pelo [Polar](https://polar.sh/), que cuida do pagamento e dos impostos. Depois
+da compra, a chave de licença chega por e-mail e também fica em **Minhas compras**, o portal do
+cliente do Polar (<https://polar.sh/lmu-narrador/portal>), onde você entra com o e-mail da compra.
 
 | Plano | Preço | Inclui |
 |-------|-------|--------|
@@ -91,7 +92,8 @@ As falas escritas por IA e as vozes de emoção opcionais (ElevenLabs e Gemini T
 assinatura ativa.
 
 - **Um computador ativo por chave.** Para usar em outro PC, abra o app no primeiro, vá na aba
-  **Licença** e clique em **Desativar este computador**; depois ative a chave no outro.
+  **Licença** e clique em **Desativar este computador**; depois ative a chave no outro. Se o
+  primeiro PC não existe mais, libere a vaga em **Minhas compras**.
 - A licença é conferida online a cada 6 horas e vale por até 7 dias sem internet.
 - Se a assinatura terminar, o app volta a narrar só com templates. Renove para voltar às falas
   por IA.
@@ -120,8 +122,8 @@ O app é **portátil**: uma pasta, sem instalador. Para desinstalar, apague a pa
 
 ### Passo a passo
 
-1. **Compre a assinatura** pelo link: **[comprar a licença](https://lmunarrador.lemonsqueezy.com/checkout/buy/c4b8a09f-1c1d-4f7e-a5c7-00b046d23bbc?enabled=2317876%2C2317894)**. Você escolhe o plano mensal ou o anual. A cobrança é feita pelo Lemon Squeezy.
-2. **Procure a chave de licença no e-mail** que você usou na compra. Ela também fica na sua página de pedidos do Lemon Squeezy ("Minhas compras").
+1. **Compre a assinatura** pelo link: **[comprar a licença](https://buy.polar.sh/polar_cl_RPAfyXGy7klokABlwqVbPehzj3otf9ttPTyvW3wxNZr)**. Você escolhe o plano mensal ou o anual. A cobrança é feita pelo Polar.
+2. **Procure a chave de licença no e-mail** que você usou na compra. Ela também fica em **Minhas compras** (<https://polar.sh/lmu-narrador/portal>): entre com o mesmo e-mail e o Polar manda um código para ele.
 3. No app, abra a aba **Licença**.
 4. **Cole a chave** no campo (ele aparece mascarado) e clique em **Ativar**.
 5. A aba passa a mostrar **"Licença ativa neste computador"**. A IA e a voz de emoção que você configurou voltam a funcionar a partir da próxima fala, sem reiniciar o app.
@@ -130,9 +132,9 @@ O app é **portátil**: uma pasta, sem instalador. Para desinstalar, apague a pa
 
 ### Regras da licença
 
-- **Um computador ativo por chave.** Para usar em outro PC, abra o app no primeiro e clique em **Desativar este computador** (precisa de internet). Depois ative a mesma chave no outro PC. Se o primeiro PC não existe mais (formatou, quebrou), fale comigo no Discord para liberar a vaga.
+- **Um computador ativo por chave.** Para usar em outro PC, abra o app no primeiro e clique em **Desativar este computador** (precisa de internet). Depois ative a mesma chave no outro PC. Se o primeiro PC não existe mais (formatou, quebrou), libere a vaga você mesmo em **Minhas compras** e ative a chave no PC novo.
 - **Colar de novo a chave que já está ativa** só avisa que ela já está ativa neste computador. Colar **outra** chave troca a licença, e a anterior é desativada deste computador.
-- **Quando a assinatura termina** (cancelada ou vencida), a aba mostra **"vencida"** e o app volta a narrar só com templates a partir da próxima fala. Uma linha de aviso aparece também na janela principal. Para voltar, renove em **Minhas compras** ou assine de novo pelo botão **Renovar/Assinar** da aba. Uma assinatura nova pode gerar uma chave nova: ative-a na aba.
+- **Quando a assinatura termina** (cancelada ou vencida), a aba mostra **"vencida"** e o app volta a narrar só com templates a partir da próxima fala. Uma linha de aviso aparece também na janela principal. Para voltar, renove em **Minhas compras** ou assine de novo pelo botão **Renovar/Assinar** da aba. A chave de uma compra nova chega por e-mail e também fica em **Minhas compras**: ative-a na aba.
 - **Sem internet:** o app confere a licença a cada 6 horas e **aguenta até 7 dias** sem conseguir conferir. Depois disso ele mostra "Licença não confirmada" até voltar a ter internet, e então volta sozinho em alguns minutos.
 - **Relógio do Windows:** voltar o relógio do computador invalida a licença até a próxima conferência online. Mantenha a hora automática ligada.
 - O arquivo `licenca.dat`, na pasta do app, guarda o estado da licença. Ele fica preso ao seu computador. **Não edite, não copie para outro PC e não compartilhe**: ele contém a sua chave.
@@ -259,7 +261,7 @@ Leia as notas de cada versão em [Releases](https://github.com/FelipeSSantos1/LM
 
 - **"LMU: aguardando o jogo".** Confira o *Enable Plugins* do jogo (seção 1), feche e abra o LMU por completo, e use o mesmo nível de permissão nos dois.
 - **A aba Licença diz "Licença não confirmada".** Falta internet há mais de 7 dias, ou o relógio do Windows está errado. Conecte-se e confira a hora automática. O app tenta de novo sozinho.
-- **"Esta licença já está ativa em outro computador".** Use **Desativar este computador** no outro PC, ou fale comigo no Discord se ele não existe mais.
+- **"Esta licença já está ativa em outro computador".** Use **Desativar este computador** no outro PC, ou, se ele não existe mais, libere a vaga em **Minhas compras**.
 - **"Licença necessária".** A assinatura não está ativa. Ative a chave (seção 2) ou renove.
 - **A IA não fala, só fala pronta.** Falta a chave do Gemini/DeepSeek, a chave foi recusada, ou a conta não tem saldo/cota. Veja a aba **Chaves** e o indicador de LLM na janela principal.
 - **A voz de emoção cai na voz normal.** Chave do ElevenLabs ausente ou recusada, voz não encontrada, créditos acabando ou limite diário atingido. Teste com **Ouvir**.
@@ -272,7 +274,7 @@ Para outros problemas, abra uma *issue* aqui no repositório ou fale comigo no D
 ## 9. Privacidade
 
 - As suas chaves de API ficam **só no seu computador**, em `chaves.toml`. O app não as envia para mim nem as grava em log.
-- Para validar a licença, o app contata o **Lemon Squeezy** (`api.lemonsqueezy.com`) e envia a **chave de licença** e o **nome do seu computador**. Nada além disso é enviado para a validação, e o app não guarda os seus dados de compra.
+- Para validar a licença, o app contata o **Polar** (`api.polar.sh`) e envia a **chave de licença** e o **nome do seu computador**. Nada além disso é enviado para a validação, e o app não guarda os seus dados de compra.
 - Para escrever as falas, o app envia o **texto dos eventos da corrida** (posições, tempos, incidentes) ao serviço de IA que você escolheu, usando a **sua** chave e sujeito aos termos dele.
 - O app não envia a sua telemetria do jogo para nenhum outro lugar.
 
