@@ -7,10 +7,22 @@ descreve a ação, e um **comentarista**, que analisa a corrida. Feito para live
 áudio sai separado, e você o capta no OBS com o VB-Cable.
 
 Aqui estão os downloads do app e o passo a passo para ativar a sua assinatura e configurar as
-chaves dos serviços de IA.
+chaves de IA e do Fish Audio.
 
 - Baixe a versão mais recente em **[Releases](https://github.com/FelipeSSantos1/LMUNarrador/releases/latest)**.
 - Assinatura (mensal ou anual): **[comprar a licença](https://buy.polar.sh/polar_cl_RPAfyXGy7klokABlwqVbPehzj3otf9ttPTyvW3wxNZr)**.
+
+> **Antes de comprar: o app precisa de duas chaves de API suas, além da assinatura.**
+> Você cria cada uma no site do serviço, e o uso é cobrado **na sua conta**, à parte da
+> assinatura:
+>
+> 1. **Uma chave de IA (LLM)**, que escreve as falas: **Gemini**, do Google, que tem plano
+>    **gratuito** (seção 4), **ou DeepSeek**, pago com saldo pré-pago (seção 5).
+> 2. **Uma chave do Fish Audio**, a voz do app. É **paga**: cerca de **US$ 1,21 por hora** de
+>    corrida no padrão, menos se você narrar só parte dos eventos (seção 6).
+>
+> Sem a chave do Fish o app fica **mudo**. Sem a chave de IA as falas não são escritas pela
+> IA: sobram só falas prontas, repetitivas.
 
 ---
 
@@ -25,7 +37,7 @@ chaves dos serviços de IA.
 - [3. Chaves de API: o que são e onde colar](#3-chaves-de-api-o-que-são-e-onde-colar)
 - [4. Criar a chave do Gemini](#4-criar-a-chave-do-gemini)
 - [5. Criar a chave do DeepSeek](#5-criar-a-chave-do-deepseek)
-- [6. Voz de emoção (opcional): ElevenLabs](#6-voz-de-emoção-opcional-elevenlabs)
+- [6. A voz: Fish Audio](#6-a-voz-fish-audio)
 - [7. Atualizar o app](#7-atualizar-o-app)
 - [8. Problemas comuns](#8-problemas-comuns)
 - [9. Privacidade](#9-privacidade)
@@ -60,7 +72,11 @@ chaves dos serviços de IA.
   VB-Cable), que aparece como uma fonte própria no OBS. Também pode tocar no alto-falante.
 - **Portátil.** Uma pasta, sem instalador e sem gravar nada fora dela. Para desinstalar, apague
   a pasta.
-- **Nunca fica mudo.** Se o serviço de IA demorar ou falhar, o app usa falas prontas (templates).
+- **Voz natural, com emoção.** As vozes vêm do **Fish Audio**, pela internet: nada de síntese
+  pesando no seu processador. Nos momentos fortes (acidente, ultrapassagem, chegada) a fala
+  sai com emoção.
+- **A IA não trava a narração.** Se o serviço de IA demorar ou falhar, o app usa falas prontas
+  (templates).
 
 ---
 
@@ -69,8 +85,10 @@ chaves dos serviços de IA.
 - Windows 11 (64 bits)
 - Le Mans Ultimate com *Settings → Gameplay → Enable Plugins → ON* (feche e abra o jogo por
   completo depois de ligar)
-- Cerca de 500 MB de espaço em disco (as vozes locais já vêm junto)
-- Opcional: chave de API do **Gemini** e/ou do **DeepSeek**, para as falas escritas por IA
+- Internet durante a corrida (a voz vem do Fish Audio)
+- Uma chave de API de IA (LLM), para escrever as falas: **Gemini** (tem plano gratuito, seção 4)
+  **ou DeepSeek** (seção 5)
+- Conta no **Fish Audio** com saldo e uma chave de API: é a voz do app (seção 6)
 - Opcional: [VB-Cable](https://vb-audio.com/Cable/) para mandar a narração ao OBS como fonte
   separada
 
@@ -84,21 +102,19 @@ cliente do Polar (<https://polar.sh/lmu-narrador/portal>), onde você entra com 
 
 | Plano | Preço | Inclui |
 |-------|-------|--------|
-| Mensal | CA$ 29,90 / mês | App completo: falas por IA e todas as vozes (você usa a sua própria chave de IA) |
+| Mensal | CA$ 29,90 / mês | App completo: falas por IA e a voz do Fish Audio (você usa as suas próprias chaves de IA e do Fish) |
 | Anual | CA$ 299,00 / ano | Igual ao mensal, com 2 meses grátis |
 
 **[Comprar a licença](https://buy.polar.sh/polar_cl_RPAfyXGy7klokABlwqVbPehzj3otf9ttPTyvW3wxNZr)** (você escolhe o plano mensal ou o anual no checkout).
 
-**Sem licença** o app abre e narra só com templates, usando as vozes locais (Piper e Kokoro).
-As falas escritas por IA e as vozes de emoção opcionais (ElevenLabs e Gemini TTS) exigem
-assinatura ativa.
+**Sem licença** o app abre, mas **fica mudo**: a voz do Fish Audio e as falas escritas por IA
+exigem assinatura ativa.
 
 - **Um computador ativo por chave.** Para usar em outro PC, abra o app no primeiro, vá na aba
   **Licença** e clique em **Desativar este computador**; depois ative a chave no outro. Se o
   primeiro PC não existe mais, libere a vaga em **Minhas compras**.
 - A licença é conferida online a cada 6 horas e vale por até 7 dias sem internet.
-- Se a assinatura terminar, o app volta a narrar só com templates. Renove para voltar às falas
-  por IA.
+- Se a assinatura terminar, o app fica mudo. Renove para a voz e as falas por IA voltarem.
 
 ---
 
@@ -114,13 +130,13 @@ O app é **portátil**: uma pasta, sem instalador. Para desinstalar, apague a pa
 
 **Aviso do Windows:** o `.exe` não tem assinatura digital de empresa. O Windows Defender ou o SmartScreen pode mostrar um aviso na primeira vez ("O Windows protegeu o computador"). Se você baixou do link oficial acima, clique em **Mais informações → Executar assim mesmo**.
 
-**Áudio:** o app usa vozes locais (Piper e Kokoro) que já vêm na pasta. Para mandar a narração ao OBS como fonte separada, instale o [VB-Cable](https://vb-audio.com/Cable/) e escolha o dispositivo de saída na aba **Geral**.
+**Áudio:** a voz vem do Fish Audio, pela internet (seção 6); a pasta não traz nem baixa vozes. Para mandar a narração ao OBS como fonte separada, instale o [VB-Cable](https://vb-audio.com/Cable/) e escolha o dispositivo de saída na aba **Geral**.
 
 ---
 
 ## 2. Ativar a sua assinatura
 
-**Sem licença o app abre e narra, mas só com falas prontas (templates).** Ele não usa a IA (Gemini ou DeepSeek) nem a voz de emoção. As vozes locais continuam funcionando. Com a licença ativa, a IA e a voz de emoção ficam liberadas.
+**Sem licença o app abre, mas fica mudo.** Ele não usa a IA (Gemini ou DeepSeek) nem a voz do Fish Audio, e a janela principal mostra "Sem voz: ative a licença na aba Licença." Com a licença ativa, a IA e a voz ficam liberadas.
 
 ### Passo a passo
 
@@ -128,15 +144,15 @@ O app é **portátil**: uma pasta, sem instalador. Para desinstalar, apague a pa
 2. **Procure a chave de licença no e-mail** que você usou na compra. Ela também fica em **Minhas compras** (<https://polar.sh/lmu-narrador/portal>): entre com o mesmo e-mail e o Polar manda um código para ele.
 3. No app, abra a aba **Licença**.
 4. **Cole a chave** no campo (ele aparece mascarado) e clique em **Ativar**.
-5. A aba passa a mostrar **"Licença ativa neste computador"**. A IA e a voz de emoção que você configurou voltam a funcionar a partir da próxima fala, sem reiniciar o app.
+5. A aba passa a mostrar **"Licença ativa neste computador"**. A IA e a voz que você configurou voltam a funcionar a partir da próxima fala, sem reiniciar o app.
 
-> Para a IA narrar de verdade você ainda precisa colocar a sua própria chave do Gemini ou do DeepSeek (seções 3 a 5).
+> Para o app falar você ainda precisa da sua chave do Fish Audio e de uma voz escolhida (seção 6). Para a IA escrever as falas, da sua chave do Gemini ou do DeepSeek (seções 3 a 5).
 
 ### Regras da licença
 
 - **Um computador ativo por chave.** Para usar em outro PC, abra o app no primeiro e clique em **Desativar este computador** (precisa de internet). Depois ative a mesma chave no outro PC. Se o primeiro PC não existe mais (formatou, quebrou), libere a vaga você mesmo em **Minhas compras** e ative a chave no PC novo.
 - **Colar de novo a chave que já está ativa** só avisa que ela já está ativa neste computador. Colar **outra** chave troca a licença, e a anterior é desativada deste computador.
-- **Quando a assinatura termina** (cancelada ou vencida), a aba mostra **"vencida"** e o app volta a narrar só com templates a partir da próxima fala. Uma linha de aviso aparece também na janela principal. Para voltar, renove em **Minhas compras** ou assine de novo pelo botão **Renovar/Assinar** da aba. A chave de uma compra nova chega por e-mail e também fica em **Minhas compras**: ative-a na aba.
+- **Quando a assinatura termina** (cancelada ou vencida), a aba mostra **"vencida"** e o app fica mudo a partir da próxima fala. Uma linha de aviso aparece também na janela principal. Para voltar, renove em **Minhas compras** ou assine de novo pelo botão **Renovar/Assinar** da aba. A chave de uma compra nova chega por e-mail e também fica em **Minhas compras**: ative-a na aba.
 - **Sem internet:** o app confere a licença a cada 6 horas e **aguenta até 7 dias** sem conseguir conferir. Depois disso ele mostra "Licença não confirmada" até voltar a ter internet, e então volta sozinho em alguns minutos.
 - **Relógio do Windows:** voltar o relógio do computador invalida a licença até a próxima conferência online. Mantenha a hora automática ligada.
 - O arquivo `licenca.dat`, na pasta do app, guarda o estado da licença. Ele fica preso ao seu computador. **Não edite, não copie para outro PC e não compartilhe**: ele contém a sua chave.
@@ -145,12 +161,12 @@ O app é **portátil**: uma pasta, sem instalador. Para desinstalar, apague a pa
 
 ## 3. Chaves de API: o que são e onde colar
 
-O app usa serviços de IA de terceiros para escrever as falas e, se você quiser, para a voz de emoção. Cada serviço exige uma **chave de API pessoal**: uma senha que identifica a sua conta, **criada por você**. O uso é cobrado (ou consome a cota gratuita) **na sua conta**, não na minha.
+O app usa serviços de terceiros para a voz (Fish Audio) e para escrever as falas com IA. Cada serviço exige uma **chave de API pessoal**: uma senha que identifica a sua conta, **criada por você**. O uso é cobrado (ou consome a cota gratuita) **na sua conta**, não na minha.
 
 | Para quê | Serviço | Obrigatório? |
 |---|---|---|
-| Escrever as falas (a "IA") | **Gemini** (Google) **ou** DeepSeek | Você precisa de **um dos dois** |
-| Voz de emoção | **ElevenLabs** (ou o Gemini TTS, com a mesma chave do Gemini) | Opcional |
+| A voz do app | **Fish Audio** | **Sim**: sem ela o app fica mudo |
+| Escrever as falas (a "IA") | **Gemini** (Google) **ou** DeepSeek | **Sim**: sem ela as falas não são escritas pela IA (sobram só falas prontas) |
 
 **Onde colar:** aba **Chaves** do app. Há um bloco para cada serviço: cole a chave no campo e clique em **Salvar chaves**. O app mostra só os 4 últimos caracteres depois de salvar. As chaves ficam guardadas **só no seu computador**, no arquivo `chaves.toml`, dentro da pasta do app.
 
@@ -168,6 +184,11 @@ Os preços e as cotas gratuitas mudam com frequência: confira sempre no site de
 
 O Gemini é o serviço de IA do Google. A chave é gerada no **Google AI Studio**.
 
+**Tem plano gratuito.** O modelo que o app usa (Gemini Flash-Lite) não cobra nada no plano
+gratuito, que tem limites de uso por minuto e por dia. No plano gratuito, o Google pode usar o
+que é enviado (o texto dos eventos da corrida) para melhorar os produtos dele. No plano pago, o
+uso é cobrado na sua conta Google.
+
 1. Entre em **<https://aistudio.google.com/apikey>** com a sua conta Google.
 2. Clique em **Create API key** (criar chave de API). Se pedir, escolha ou crie um projeto.
 3. **Copie** a chave (ela começa com `AIza…`).
@@ -177,7 +198,6 @@ O Gemini é o serviço de IA do Google. A chave é gerada no **Google AI Studio*
 Documentação do Google sobre a chave: <https://ai.google.dev/gemini-api/docs/api-key>.
 Preços e limites: <https://ai.google.dev/gemini-api/docs/pricing>.
 
-A mesma chave do Gemini também serve para a **voz de emoção do Gemini TTS** (seção 6).
 
 ---
 
@@ -198,52 +218,47 @@ Se o app disser "Licença necessária" ao escolher Gemini ou DeepSeek, a sua lic
 
 ---
 
-## 6. Voz de emoção (opcional): ElevenLabs
+## 6. A voz: Fish Audio
 
-Além das vozes locais (Piper e Kokoro), o app pode usar uma **voz de emoção** na internet. Ela fala os momentos mais fortes da corrida (acidente, líder rodando, ultrapassagem, chegada) com mais expressão.
+A voz do app é a do **Fish Audio**, um serviço de voz na internet. O narrador e o comentarista
+falam pelo Fish, cada um com a sua voz, e os momentos mais fortes da corrida (acidente, líder
+rodando, ultrapassagem, chegada) saem com emoção. Como o áudio é gerado nos servidores do Fish,
+nada disso pesa no seu processador.
 
-**Duas vantagens:**
+**Ela é obrigatória.** Sem a licença ativa, sem a chave do Fish ou sem uma voz escolhida, o app
+fica mudo, e a janela principal mostra uma linha "Sem voz: ..." dizendo o que falta. A linha
+some sozinha quando você resolve.
 
-- **Consome menos CPU do seu PC.** As vozes locais são geradas pelo seu processador, o que pesa quando o jogo e a live já usam muito dele. A voz de emoção é gerada nos servidores do serviço e só chega o áudio.
-- Soa mais natural e expressiva.
+**O preço:** cada fala consome créditos da **sua conta** do Fish Audio, cobrados pelo tamanho do
+texto (US$ 15 por milhão de bytes no modelo padrão, `s2.1-pro`). Com tudo ligado, uma hora de
+corrida custa cerca de **US$ 1,21** (estimativa do próprio app, na aba **Vozes**).
 
-**O preço:** ela precisa de uma **conta no ElevenLabs** e de uma **chave de API pessoal**. Cada fala consome créditos da **sua conta** do ElevenLabs.
+### Como configurar o Fish Audio
 
-### Como configurar o ElevenLabs
+1. Crie uma conta em **<https://fish.audio>** e coloque saldo para a API.
+2. Já logado, abra **<https://fish.audio/app/developers/get-started/>** e clique em **Get your API key**. **Copie a chave na hora**: ela só é mostrada uma vez.
+3. No app, aba **Chaves**, bloco **Fish Audio**: cole e clique em **Salvar chaves**.
+4. Aba **Vozes**: em **Narrador**, clique em **Buscar** (com o campo vazio, ou digite um termo), ouça as opções com **▶ Amostra** (grátis) e escolha uma voz. Para o comentarista soar diferente, escolha **outra voz** em **Comentarista** (vazio = a mesma do narrador).
+5. Clique em **Salvar**. Use o botão **Ouvir** para testar (ele gasta um pouco de crédito). Se falhar, ele mostra o motivo (por exemplo "chave recusada" ou "voz não encontrada").
 
-1. Crie uma conta em **<https://elevenlabs.io>**.
-2. Já logado, abra **<https://elevenlabs.io/app/settings/api-keys>**. Se o endereço mudar, procure **API Keys** no menu da sua conta.
-3. Clique para **criar uma chave**, dê um nome (por exemplo "Narrador LMU") e **copie** a chave. Se o ElevenLabs permitir restringir as permissões da chave, deixe só o necessário para gerar voz e listar vozes.
-4. No app, aba **Chaves**, bloco **ElevenLabs**: cole e clique em **Salvar chaves**.
-5. Aba **Vozes**: escolha o motor **elevenlabs**, clique em **Carregar vozes** e escolha uma voz da sua conta. No plano gratuito, vozes da biblioteca podem ser recusadas pela API: use uma voz **sua** ou da sua lista. Para o narrador e o comentarista soarem diferentes, escolha **vozes diferentes**.
-6. Use o botão **Ouvir** para testar. Se falhar, ele mostra o motivo (por exemplo "chave recusada" ou "voz não encontrada").
-7. **Reinicie o app** para a mudança de motor valer.
+Documentação do Fish Audio:
 
-Documentação do ElevenLabs:
+- Como obter a chave de API: <https://docs.fish.audio/developer-guide/getting-started/api-key>
+- Preços e limites: <https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits>
 
-- Como a chave de API funciona: <https://elevenlabs.io/docs/api-reference/authentication>
-- Primeiros passos: <https://elevenlabs.io/docs/quickstart>
-- Planos e preços: <https://elevenlabs.io/pricing>
+> **Sobre as vozes:** o catálogo público do Fish pode ter imitações de pessoas reais feitas por terceiros. Por padrão o app mostra só as vozes licenciadas pelo Fish, mas a escolha da voz e o uso dela são responsabilidade de quem usa o app.
 
-### Quanto ela cobre da corrida
+### Quanto gastar
 
-Na aba **Vozes** a opção **Cobertura** controla o gasto:
+Na aba **Vozes**, o botão **Editar eventos…** abre a tabela que decide **o que é falado**, por tipo de evento e por papel. No topo há presets:
 
-| Cobertura | O que fala na voz de emoção |
-|---|---|
-| **críticos** (padrão) | Só o narrador, nos eventos críticos. O resto fica nas vozes locais. É a opção mais barata. |
-| **narrador** | Todas as falas do narrador. |
-| **tudo** | Narrador e comentarista, a transmissão inteira. |
+| Preset | O que é falado | Custo aproximado |
+|---|---|---|
+| **Tudo** (padrão) | Narrador e comentarista, a transmissão inteira | ≈ US$ 1,21 por hora |
+| **Narrador** | Todas as falas do narrador; o comentarista só nos eventos críticos | ≈ US$ 0,92 por hora |
+| **Críticos** | Só o narrador, nos eventos críticos; o comentarista fica calado | ≈ US$ 0,26 por hora |
 
-Comece em **críticos**. Quanto mais falas na voz de emoção, mais créditos você gasta. O app tem um **limite de chamadas por dia** para proteger o seu bolso: quando acaba, as falas continuam nas vozes locais. Se alguma fala falhar ou demorar, ela sai na voz local e a narração segue.
-
-### Alternativa: Gemini TTS
-
-Se você já tem a chave do Gemini, o motor **gemini** da aba **Vozes** usa a mesma chave, sem criar conta nova. A configuração é a mesma: escolha o motor, a voz, teste com **Ouvir** e reinicie o app.
-
-> A voz de emoção também só funciona com a **licença ativa**.
-
----
+Um evento desmarcado não é falado. Para gastar menos, desmarque eventos frequentes (por exemplo Bandeira) ou limite as **falas por minuto**: o `rpm` em `[vozes.emocao]` (aba **Avançado**; padrão 20, `0` = sem limite). Não há limite diário. Uma fala que o Fish não entrega a tempo (rede, limite) é pulada e a narração segue.
 
 ## 7. Atualizar o app
 
@@ -266,7 +281,8 @@ Leia as notas de cada versão em [Releases](https://github.com/FelipeSSantos1/LM
 - **"Esta licença já está ativa em outro computador".** Use **Desativar este computador** no outro PC, ou, se ele não existe mais, libere a vaga em **Minhas compras**.
 - **"Licença necessária".** A assinatura não está ativa. Ative a chave (seção 2) ou renove.
 - **A IA não fala, só fala pronta.** Falta a chave do Gemini/DeepSeek, a chave foi recusada, ou a conta não tem saldo/cota. Veja a aba **Chaves** e o indicador de LLM na janela principal.
-- **A voz de emoção cai na voz normal.** Chave do ElevenLabs ausente ou recusada, voz não encontrada, créditos acabando ou limite diário atingido. Teste com **Ouvir**.
+- **O app não fala e a janela mostra "Sem voz: ...".** Falta a licença, a chave do Fish Audio ou a voz: a linha diz qual (seções 2 e 6).
+- **Algumas falas somem.** Chave do Fish recusada, voz não encontrada, créditos acabando, internet instável ou `rpm` baixo. Teste com **Ouvir** na aba **Vozes**.
 - **Não sai som no OBS.** Escolha o dispositivo do VB-Cable na aba **Geral** e reinicie o app.
 
 Para outros problemas, abra uma *issue* aqui no repositório ou fale comigo no Discord: **https://discord.gg/M57WADguZ**. Se puder, anexe o arquivo da pasta `logs\` (ele não contém as suas chaves).
@@ -278,6 +294,7 @@ Para outros problemas, abra uma *issue* aqui no repositório ou fale comigo no D
 - As suas chaves de API ficam **só no seu computador**, em `chaves.toml`. O app não as envia para mim nem as grava em log.
 - Para validar a licença, o app contata o **Polar** (`api.polar.sh`) e envia a **chave de licença** e o **nome do seu computador**. Nada além disso é enviado para a validação, e o app não guarda os seus dados de compra.
 - Para escrever as falas, o app envia o **texto dos eventos da corrida** (posições, tempos, incidentes) ao serviço de IA que você escolheu, usando a **sua** chave e sujeito aos termos dele.
+- Para a voz, o app envia o **texto de cada fala** ao **Fish Audio** (`api.fish.audio`), usando a **sua** chave e sujeito aos termos dele.
 - O app não envia a sua telemetria do jogo para nenhum outro lugar.
 
 ---
