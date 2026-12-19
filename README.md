@@ -87,6 +87,8 @@ cliente do Polar (<https://polar.sh/lmu-narrador/portal>), onde você entra com 
 | Mensal | CA$ 29,90 / mês | App completo: falas por IA e todas as vozes (você usa a sua própria chave de IA) |
 | Anual | CA$ 299,00 / ano | Igual ao mensal, com 2 meses grátis |
 
+**[Comprar a licença](https://buy.polar.sh/polar_cl_RPAfyXGy7klokABlwqVbPehzj3otf9ttPTyvW3wxNZr)** (você escolhe o plano mensal ou o anual no checkout).
+
 **Sem licença** o app abre e narra só com templates, usando as vozes locais (Piper e Kokoro).
 As falas escritas por IA e as vozes de emoção opcionais (ElevenLabs e Gemini TTS) exigem
 assinatura ativa.

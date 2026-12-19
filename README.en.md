@@ -89,6 +89,8 @@ Polar's customer portal (<https://polar.sh/lmu-narrador/portal>), where you sign
 | Monthly | CA$ 29.90 / month | Full app: AI-written lines and all voices (you use your own AI key) |
 | Yearly | CA$ 299.00 / year | Same as monthly, with 2 months free |
 
+**[Buy a license](https://buy.polar.sh/polar_cl_RPAfyXGy7klokABlwqVbPehzj3otf9ttPTyvW3wxNZr)** (you choose the monthly or yearly plan at checkout).
+
 **Without a license** the app opens and narrates using templates only, with the local voices
 (Piper and Kokoro). AI-written lines and the optional emotion voices (ElevenLabs and Gemini
 TTS) require an active subscription.
